@@ -1,0 +1,15 @@
+@"
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+error.log
+
+# Node.js
+node_modules/
+
+# Environment & Secrets
+.env
+*.pem
+"@ | Out-File -FilePath .gitignore -Encoding utf8
